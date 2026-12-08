@@ -1,0 +1,13 @@
+<svg width="142" height="44" viewBox="0 0 142 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="4" y="4" width="10" height="36" rx="5" fill="#3B32B3" />
+  
+  
+  <path d="M34.5 4H42.5L26.5 22L42.5 40H34.5L18.5 22L34.5 4Z" fill="#5C67E6" />
+  
+  
+  <text x="52" y="31" fill="#FFFFFF" font-family="&#39;Plus Jakarta Sans&#39;, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="25" letter-spacing="-0.5">Kineo</text>
+  
+  
+  <circle cx="127" cy="28.5" r="3.2" fill="#5C67E6" />
+</svg>
