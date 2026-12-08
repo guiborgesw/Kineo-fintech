@@ -1,91 +1,101 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <title>Kineo Fintech</title>
-</head>
+    <link rel="stylesheet" href="./css/output.css" />
+  </head>
 
-<body>
+  <body>
     <header>
-        <nav>
+        <nav 
+            class="kineo-layer-nav flex flex-col md:flex-row items-center justify-between px-10 py-4 gap-4 max-w-6xl mx-auto mt-4 mx-4 lg:mx-auto rounded-2xl"
+        >
             <img src="./assets/Kineo-Fintech.svg" alt="Kineo Fintech Logo" />
-            <ul>
-                <li><a href="#">Página Inicial</a></li>
-                <li><a href="#">Investimentos</a></li>
-                <li><a href="#">Meu Perfil</a></li>
+            <ul class="flex items-center gap-6">
+                <li>
+                    <a class="transition-colors hover:text-kineo-accent" href="#">Página Inicial</a>
+                </li>
+                <li>
+                    <a class="transition-colors hover:text-kineo-accent" href="#">Investimentos</a>
+                </li>
+                <li>
+                    <a class="transition-colors hover:text-kineo-accent" href="#">Meu Perfil</a>
+                </li>
             </ul>
         </nav>
     </header>
     <main>
-        <h1>Meus Investimentos</h1>
-        <div>
-            <p>
-                <strong>Total Investido:</strong>
-                <span>R$ 26.437,77</span>
-            </p>
-            <button type="button">
-                Novo Investimento
-            </button>
-        </div>
+      <h1>Meus Investimentos</h1>
+      <div>
+        <p>
+          <strong>Total Investido:</strong>
+          <span>R$ 26.437,77</span>
+        </p>
+        <button type="button">Novo Investimento</button>
+      </div>
 
-        <section>
-            <article>
-                <h2>Tesouro Selic</h2>
-                <div>
-                    <p>Total: R$ 7.404,81</p>
-                    <button type="button">Aportar</button>
-                </div>
-                <div>
-                    <p>Renda Fixa</p>
-                    <p>14% <img src="./assets/increasing-arrow.svg" alt="" /></p>
-                </div>
-            </article>
-            <article>
-                <h2>CDB</h2>
-                <div>
-                    <p>Total: R$ 5.000,00</p>
-                    <button type="button">Aportar</button>
-                </div>
-                <div>
-                    <p>Renda Fixa</p>
-                    <p>115% CDI <img src="./assets/increasing-arrow.svg" alt="" /></p>
-                </div>
-            </article>
-            <article>
-                <h2>Ações</h2>
-                <div>
-                    <p>Total: R$ 10.896,00</p>
-                    <button type="button">Aportar</button>
-                </div>
-                <div>
-                    <p>Renda Variável</p>
-                    <p>57% <img src="./assets/increasing-arrow.svg" alt="" /></p>
-                </div>
-            </article>
-            <article>
-                <h2>Criptomoedas</h2>
-                <div>
-                    <p>Total: R$ 3.136,96</p>
-                    <button type="button">Aportar</button>
-                </div>
-                <div>
-                    <p>Renda Variável</p>
-                    <p>-72% <img src="./assets/decreasing-arrow.svg" alt="" /></p>
-                </div>
-            </article>
-        </section>
+      <section>
+        <article>
+          <h2>Tesouro Selic</h2>
+          <div>
+            <p>Total: R$ 7.404,81</p>
+            <button type="button">Aportar</button>
+          </div>
+          <div>
+            <p>Renda Fixa</p>
+            <p>14% <img src="./assets/increasing-arrow.svg" alt="" /></p>
+          </div>
+        </article>
+        <article>
+          <h2>CDB</h2>
+          <div>
+            <p>Total: R$ 5.000,00</p>
+            <button type="button">Aportar</button>
+          </div>
+          <div>
+            <p>Renda Fixa</p>
+            <p>115% CDI <img src="./assets/increasing-arrow.svg" alt="" /></p>
+          </div>
+        </article>
+        <article>
+          <h2>Ações</h2>
+          <div>
+            <p>Total: R$ 10.896,00</p>
+            <button type="button">Aportar</button>
+          </div>
+          <div>
+            <p>Renda Variável</p>
+            <p>57% <img src="./assets/increasing-arrow.svg" alt="" /></p>
+          </div>
+        </article>
+        <article>
+          <h2>Criptomoedas</h2>
+          <div>
+            <p>Total: R$ 3.136,96</p>
+            <button type="button">Aportar</button>
+          </div>
+          <div>
+            <p>Renda Variável</p>
+            <p>-72% <img src="./assets/decreasing-arrow.svg" alt="" /></p>
+          </div>
+        </article>
+      </section>
     </main>
     <footer>
-        <p>&copy; 2026, Kineo Fintech. Todos os direitos reservados ao Guilherme Borges.</p>
+      <p>
+        &copy; 2026, Kineo Fintech. Todos os direitos reservados ao Guilherme
+        Borges.
+      </p>
     </footer>
-</body>
-
+  </body>
 </html>
