@@ -1,1 +1,53 @@
 @import "tailwindcss";
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Cores da Marca */
+  --color-kineo-primary: #4f46e5;
+  --color-kineo-primary-hover: #4338ca;
+  --color-kineo-indigo: #3b32b3;
+  --color-kineo-accent: #5c67e6;
+
+  /* Superfícies e Bordas */
+  --color-kineo-black: #0d0d0f;
+  --color-kineo-surface: #18181c;
+  --color-kineo-card: #1f1f24;
+  --color-kineo-border: #2e2e36;
+
+  /* Indicadores Financeiros */
+  --color-kineo-up: #00b37e;
+  --color-kineo-down: #f75a68;
+}
+
+/* --- Variáveis Globais e Base --- */
+:root {
+  --bg-gradient-kineo: linear-gradient(160deg, #0b0b0d 0%, #18181b 52%, #2b2b30 100%);
+  --glass-layer: rgba(20, 20, 24, 0.82);
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-gradient-kineo);
+  background-attachment: fixed;
+  color: #f4f4f6;
+  min-height: 100vh;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.monetary-value {
+  font-variant-numeric: tabular-nums;
+}
+
+.kineo-layer-nav {
+  background-color: rgba(13, 13, 15, 0.88);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-kineo-border);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+.kineo-layer-main {
+  background: linear-gradient(180deg, rgba(28, 28, 33, 0.92) 0%, rgba(20, 20, 24, 0.96) 100%);
+  border: 1px solid var(--color-kineo-border);
+  box-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.75);
+}
