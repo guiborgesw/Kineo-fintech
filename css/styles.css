@@ -118,3 +118,11 @@ body {
     background-color: var(--color-kineo-primary-hover);
   }
 }
+
+@media (min-width: 1280px) and (min-height: 960px) {
+  .kineo-footer {
+    position: fixed;
+    bottom: 0;
+    inset-inline: 0;
+  }
+}
