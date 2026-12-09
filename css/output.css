@@ -219,6 +219,9 @@
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
+  }
   .flex {
     display: flex;
   }
@@ -276,6 +279,12 @@
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
+  .gap-10 {
+    gap: calc(var(--spacing) * 10);
+  }
   .gap-12 {
     gap: calc(var(--spacing) * 12);
   }
@@ -316,6 +325,9 @@
   }
   .px-6 {
     padding-inline: calc(var(--spacing) * 6);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
   }
   .py-4 {
     padding-block: calc(var(--spacing) * 4);
@@ -406,8 +418,20 @@
     transition-duration: var(--tw-duration, var(--default-transition-duration));
   }
   @media (width >= 48rem) {
+    .md\:fixed {
+      position: fixed;
+    }
+    .md\:inset-x-0 {
+      inset-inline: 0px;
+    }
+    .md\:bottom-0 {
+      bottom: 0px;
+    }
     .md\:mt-6 {
       margin-top: calc(var(--spacing) * 6);
+    }
+    .md\:mb-20 {
+      margin-bottom: calc(var(--spacing) * 20);
     }
     .md\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -423,6 +447,12 @@
     }
     .md\:gap-10 {
       gap: calc(var(--spacing) * 10);
+    }
+    .md\:gap-12 {
+      gap: calc(var(--spacing) * 12);
+    }
+    .md\:rounded-none {
+      border-radius: 0;
     }
     .md\:px-10 {
       padding-inline: calc(var(--spacing) * 10);

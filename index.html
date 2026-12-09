@@ -20,30 +20,44 @@
       <nav
         class="kineo-layer-nav flex flex-col md:flex-row items-center md:items-stretch justify-between px-6 md:px-10 py-4 md:py-0 gap-4 max-w-7xl mt-4 mx-4 lg:mx-auto rounded-2xl overflow-hidden"
       >
-        <img class="self-center md:py-4" src="./assets/Kineo-Fintech.svg" alt="Kineo Fintech Logo" />
-        <ul class="flex flex-wrap justify-center items-stretch gap-1 pt-2 pb-2">
-            <li class="flex items-stretch">
-                <a class="nav-link rounded-lg" href="#">Página Inicial</a>
-            </li>
-            <li class="flex items-stretch">
-                <a class="nav-link rounded-lg" href="#">Investimentos</a>
-            </li>
-            <li class="flex items-stretch">
-                <a class="nav-link rounded-lg" href="#">Meu Perfil</a>
-            </li>
+        <img
+          class="self-center md:py-4"
+          src="./assets/Kineo-Fintech.svg"
+          alt="Kineo Fintech Logo"
+        />
+        <ul
+          class="flex flex-wrap justify-center items-stretch gap-1 pt-2 pb-2"
+        >
+          <li class="flex items-stretch">
+            <a class="nav-link rounded-lg" href="#"
+              >Página Inicial</a
+            >
+          </li>
+          <li class="flex items-stretch">
+            <a class="nav-link rounded-lg" href="#"
+              >Investimentos</a
+            >
+          </li>
+          <li class="flex items-stretch">
+            <a class="nav-link rounded-lg" href="#"
+              >Meu Perfil</a
+            >
+          </li>
         </ul>
       </nav>
     </header>
+
     <main
-      class="kineo-layer-main flex flex-col mx-auto lg:max-auto gap-12 max-w-7xl p-6 md:py-12 md:px-10 mt-6 rounded-2xl"
+      class="kineo-layer-main flex flex-col mx-4 lg:mx-auto gap-10 md:gap-12 max-w-7xl p-6 md:py-12 md:px-10 mt-6 mb-6 md:mb-20 rounded-2xl"
     >
       <h1 class="text-2xl md:text-3xl font-bold">Meus Investimentos</h1>
+
       <div
         class="flex flex-col md:flex-row md:items-center justify-between gap-4"
       >
         <div class="flex flex-col gap-1">
           <span
-            class="text-xm font-semibold uppercase tracking-wider text-zinc-400"
+            class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
           >
             Total Investido
           </span>
@@ -57,7 +71,9 @@
         <button class="btn-aporte" type="button">Novo Investimento</button>
       </div>
 
-      <section class="grid grid-cols-1 md:grid-cols-2 md:gap-10 mt-2 md:mt-6">
+      <section
+        class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 mt-2 md:mt-6"
+      >
         <article class="kineo-card">
           <div class="flex items-center justify-between gap-4">
             <h2 class="text-xl font-medium">Tesouro Selic</h2>
@@ -66,10 +82,14 @@
 
           <div class="flex items-center justify-between gap-4">
             <div class="flex flex-col gap-1">
-              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+              <span
+                class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
+              >
                 Total Aplicado
               </span>
-              <span class="monetary-value text-xl md:text-2xl font-bold tracking-tight">
+              <span
+                class="monetary-value text-xl md:text-2xl font-bold tracking-tight"
+              >
                 R$ 7.404,81
               </span>
             </div>
@@ -101,10 +121,14 @@
 
           <div class="flex items-center justify-between gap-4">
             <div class="flex flex-col gap-1">
-              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+              <span
+                class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
+              >
                 Total Aplicado
               </span>
-              <span class="monetary-value text-xl md:text-2xl font-bold tracking-tight">
+              <span
+                class="monetary-value text-xl md:text-2xl font-bold tracking-tight"
+              >
                 R$ 5.000,00
               </span>
             </div>
@@ -136,10 +160,14 @@
 
           <div class="flex items-center justify-between gap-4">
             <div class="flex flex-col gap-1">
-              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+              <span
+                class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
+              >
                 Total Aplicado
               </span>
-              <span class="monetary-value text-xl md:text-2xl font-bold tracking-tight">
+              <span
+                class="monetary-value text-xl md:text-2xl font-bold tracking-tight"
+              >
                 R$ 10.896,00
               </span>
             </div>
@@ -171,10 +199,14 @@
 
           <div class="flex items-center justify-between gap-4">
             <div class="flex flex-col gap-1">
-              <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+              <span
+                class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
+              >
                 Total Aplicado
               </span>
-              <span class="monetary-value text-xl md:text-2xl font-bold tracking-tight">
+              <span
+                class="monetary-value text-xl md:text-2xl font-bold tracking-tight"
+              >
                 R$ 3.136,96
               </span>
             </div>
@@ -199,9 +231,13 @@
         </article>
       </section>
     </main>
-    <footer class="fixed bottom-0 inset-x-0 max-w-7xl mx-auto px-4 py-6 text-center text-xm text-zinc-500">
+
+    <footer
+      class="md:fixed md:bottom-0 md:inset-x-0 max-w-7xl mx-auto px-4 py-6 text-center text-xs text-zinc-500"
+    >
       <p>
-        &copy; 2026 Kineo Fintech. Desenvolvido por Guilherme Borges. Todos os direitos reservados.
+        &copy; 2026, Kineo Fintech. Todos os direitos reservados ao Guilherme
+        Borges.
       </p>
     </footer>
   </body>
