@@ -4,6 +4,7 @@
     "tailwindcss": "^4.3.5"
   },
   "scripts": {
-    "watch": "@tailwindcss -i ./css/styles.css -o ./css/output.css --watch"
+    "build": "tailwindcss -i ./css/styles.css -o ./css/output.css",
+    "watch": "tailwindcss -i ./css/styles.css -o ./css/output.css --watch"
   }
 }
