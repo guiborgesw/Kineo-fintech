@@ -25,21 +25,25 @@
           src="./assets/Kineo-Fintech.svg"
           alt="Kineo Fintech Logo"
         />
-        <ul
-          class="flex flex-wrap justify-center items-stretch gap-1 pt-2 pb-2"
-        >
-          <li class="flex items-stretch">
-            <a class="nav-link rounded-lg" href="#"
+        <ul class="flex flex-wrap justify-center items-stretch gap-1 pt-2 pb-2">
+          <li id="inicio" class="group flex items-stretch scroll-mt-40">
+            <a
+              class="nav-link rounded-lg relative after:absolute after:inset-x-5 after:bottom-0 after:h-0.5 after:rounded-full after:bg-kineo-accent after:scale-x-0 after:transition-transform group-target:after:scale-x-100"
+              href="#inicio"
               >Página Inicial</a
             >
           </li>
-          <li class="flex items-stretch">
-            <a class="nav-link rounded-lg" href="#"
+          <li id="investimentos" class="group flex items-stretch scroll-mt-40">
+            <a
+              class="nav-link rounded-lg relative after:absolute after:inset-x-5 after:bottom-0 after:h-0.5 after:rounded-full after:bg-kineo-accent after:scale-x-0 after:transition-transform group-target:after:scale-x-100 [body:not(:has(nav_li:target))_&]:after:scale-x-100"
+              href="#investimentos"
               >Investimentos</a
             >
           </li>
-          <li class="flex items-stretch">
-            <a class="nav-link rounded-lg" href="#"
+          <li id="perfil" class="group flex items-stretch scroll-mt-40">
+            <a
+              class="nav-link rounded-lg relative after:absolute after:inset-x-5 after:bottom-0 after:h-0.5 after:rounded-full after:bg-kineo-accent after:scale-x-0 after:transition-transform group-target:after:scale-x-100"
+              href="#perfil"
               >Meu Perfil</a
             >
           </li>
@@ -75,12 +79,16 @@
         class="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-10 mt-2 md:mt-6"
       >
         <article class="kineo-card p-5 md:p-8">
-          <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <div
+            class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"
+          >
             <h2 class="text-xl font-medium">Tesouro Selic</h2>
             <span class="kineo-badge">Renda Fixa</span>
           </div>
 
-          <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between"
+          >
             <div class="flex flex-col gap-1">
               <span
                 class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
@@ -93,7 +101,9 @@
                 R$ 7.404,81
               </span>
             </div>
-            <button class="btn-aporte w-full sm:w-auto" type="button">Aportar</button>
+            <button class="btn-aporte w-full sm:w-auto" type="button">
+              Aportar
+            </button>
           </div>
 
           <div
@@ -114,12 +124,16 @@
         </article>
 
         <article class="kineo-card p-5 md:p-8">
-          <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <div
+            class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"
+          >
             <h2 class="text-xl font-medium">CDB</h2>
             <span class="kineo-badge">Renda Fixa</span>
           </div>
 
-          <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between"
+          >
             <div class="flex flex-col gap-1">
               <span
                 class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
@@ -132,7 +146,9 @@
                 R$ 5.000,00
               </span>
             </div>
-            <button class="btn-aporte w-full sm:w-auto" type="button">Aportar</button>
+            <button class="btn-aporte w-full sm:w-auto" type="button">
+              Aportar
+            </button>
           </div>
 
           <div
@@ -153,12 +169,16 @@
         </article>
 
         <article class="kineo-card p-5 md:p-8">
-          <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <div
+            class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"
+          >
             <h2 class="text-xl font-medium">Ações</h2>
             <span class="kineo-badge">Renda Variável</span>
           </div>
 
-          <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between"
+          >
             <div class="flex flex-col gap-1">
               <span
                 class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
@@ -171,7 +191,9 @@
                 R$ 10.896,00
               </span>
             </div>
-            <button class="btn-aporte w-full sm:w-auto" type="button">Aportar</button>
+            <button class="btn-aporte w-full sm:w-auto" type="button">
+              Aportar
+            </button>
           </div>
 
           <div
@@ -192,12 +214,16 @@
         </article>
 
         <article class="kineo-card p-5 md:p-8">
-            <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <div
+            class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2"
+          >
             <h2 class="text-xl font-medium">Cripto</h2>
-                <span class="kineo-badge">Renda Variável</span>
-            </div>
+            <span class="kineo-badge">Renda Variável</span>
+          </div>
 
-          <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div
+            class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between"
+          >
             <div class="flex flex-col gap-1">
               <span
                 class="text-xs font-semibold uppercase tracking-wider text-zinc-400"
@@ -210,7 +236,9 @@
                 R$ 3.136,96
               </span>
             </div>
-            <button class="btn-aporte w-full sm:w-auto" type="button">Aportar</button>
+            <button class="btn-aporte w-full sm:w-auto" type="button">
+              Aportar
+            </button>
           </div>
 
           <div
@@ -232,9 +260,12 @@
       </section>
     </main>
 
-    <footer class="w-full max-w-7xl mx-auto mt-auto px-4 py-6 text-center text-xs text-zinc-400">
+    <footer
+      class="w-full max-w-7xl mx-auto mt-auto px-4 py-6 text-center text-xs text-zinc-400"
+    >
       <p>
-        &copy; 2026 Kineo Fintech. Desenvolvido por Guilherme Borges. Todos os direitos reservados.
+        &copy; 2026 Kineo Fintech. Desenvolvido por Guilherme Borges. Todos os
+        direitos reservados.
       </p>
     </footer>
   </body>
